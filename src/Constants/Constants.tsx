@@ -16,6 +16,13 @@
  *     }
  */
 export const upcomingEvents = [
+  {
+    image: "../assets/GBMs/NNN.png",
+    title: "Neural Networking Night",
+    date: "December 4th",
+    location: "SAC 302",
+    description: "An evening filled with fun, good food, board games, prizes, and meeting new people!"
+  }
 ];
 
 /** Array of previous events in the form of an EventProp so it can be passed to EventSection tag.
