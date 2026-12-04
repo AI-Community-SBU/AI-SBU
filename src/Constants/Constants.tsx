@@ -136,6 +136,21 @@ export const eboardMembers = [
     role: "Treasurer",
   },
   {
+    image: "../assets/eboardphotos/Rumman.jpg",
+    name: "Rumman Khan",
+    role: "Event Coordinator",
+  },
+  {
+    image: "../assets/eboardphotos/Het.jpg",
+    name: "Het Shah",
+    role: "Project Manager",
+  },
+  {
+    image: "../assets/eboardphotos/Alejandro.jpg",
+    name: "Alejandro Morales",
+    role: "Webmaster",
+  },
+  {
     image: "../assets/eboardphotos/Anderson.jpg",
     name: "Anderson Chan",
     role: "Branding Manager",
@@ -164,21 +179,6 @@ export const eboardMembers = [
     image: "../assets/eboardphotos/Maha.jpg",
     name: "Maha Mouzzam",
     role: "Public Relations Chair",
-  },
-  {
-    image: "../assets/eboardphotos/Rumman.jpg",
-    name: "Rumman Khan",
-    role: "Event Coordinator",
-  },
-  {
-    image: "../assets/eboardphotos/Het.jpg",
-    name: "Het Shah",
-    role: "Project Manager",
-  },
-  {
-    image: "../assets/eboardphotos/Alejandro.jpg",
-    name: "Alejandro Morales",
-    role: "Webmaster",
   },
   {
     image: "../assets/eboardphotos/Tanzeel.jpg",
