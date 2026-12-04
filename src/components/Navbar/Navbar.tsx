@@ -39,7 +39,7 @@ const Navbar = () => {
           {/*Responsible for the Navbar you see on desktops which disappears on mobile screens*/}
           <nav className="nav">
             <Link className="home-icon-link" to="/AI-SBU">
-              <img src="./assets/Logo.png" className="logo" />
+              <img src={`${import.meta.env.BASE_URL}assets/Logo.png`} className="logo" alt="AI Community logo" />
             </Link>
             <ul className="links">
               <li>
@@ -75,7 +75,7 @@ const Navbar = () => {
                 </NavLink>
               </li>
             </ul>
-            <img className="menu-icon" src="./assets/menuIcon.svg" onClick={changeDropdownStatus}/>
+            <img className="menu-icon" src={`${import.meta.env.BASE_URL}assets/menuIcon.svg`} alt="Menu" onClick={changeDropdownStatus}/>
           </nav>
 
           {/*Responsible for the Navbar you see on mobile devices which disappears on desktop screens*/}

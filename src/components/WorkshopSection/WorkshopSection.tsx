@@ -50,9 +50,11 @@ const WorkshopSection = (workshopSection: WorkshopSectionProp) => {
   return (
     <div className = "workshopsection-background" style = {{backgroundColor: workshopSection.backgroundColor, backgroundImage: workshopSection.backgroundImage}}>
       <h1 className="workshopsection-title">{workshopSection.title}</h1>
-      <ul className="workshopsection-list">
-        {workshopSection.workshops.map((workshop, index) => <li key={index}><Workshop name = {workshop.name} caption={workshop.caption} description={workshop.description} image = {workshop.image} signuplink={workshop.signuplink}/></li>)}
-      </ul>
+      {workshopSection.workshops.length > 0
+        ? <ul className="workshopsection-list">
+            {workshopSection.workshops.map((workshop, index) => <li key={index}><Workshop name = {workshop.name} caption={workshop.caption} description={workshop.description} image = {workshop.image} signuplink={workshop.signuplink}/></li>)}
+          </ul>
+        : <h3 className="workshopsection-errormessage">{workshopSection.errorMessage}</h3>}
     </div>
   );
 };

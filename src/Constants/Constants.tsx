@@ -314,7 +314,7 @@ export const photos = [
  *       image: "../assets/.../imagename.filetype",
  *       caption: "Quick statement to read as the user scrolls by",
  *       signuplink: "www.google.com" or "",
- *       description: "Whatever you write here as a description can and should be long. Promote everything about this event because we want to be the best club on campus (if not, the world)"
+ *       description: "2-3 friendly sentences on what members will learn and do. Keep it short, like the 'What We Do' blurb on the Home page"
  *     }
  */
 export const workshops = [
@@ -325,7 +325,7 @@ export const workshops = [
       "Get A Hands-On Introduction to Machine Learning Through Lessons & Real-World Projects!",
     signuplink: "",
     description:
-      "Join us this fall semester for an engaging and educational Machine Learning Bootcamp, hosted by the AI community at SBU! This comprehensive workshop is designed to introduce students to the core principles of machine learning and the Python programming language. Over the course of the semester, participants will dedicate a minimum of two hours weekly to learn through dynamic, hands-on projects. Our curriculum covers a range of essential topics, including Linear Regression, K-Nearest Neighbors, Logistic Regression, and the development of Pipelines. Additionally, students will explore the intricacies of Vector-Controlled Machines and other advanced subjects. The workshop will be led by the experienced members of our club's executive board, ensuring a high-quality learning experience. What sets this bootcamp apart is its focus on practical application. Participants will sharpen their skills through significant capstone projects, designed to mimic real-world challenges. By the end of the bootcamp, students will not only grasp the basics of Machine Learning and Supervised Learning but also delve into key concepts like regression. As a bonus, the workshop will provide an introductory glimpse into deep learning. Participants will learn about the Perceptron model, a single neuron, and embark on creating a deep neural network tailored for a regression task. This bootcamp is an unmissable opportunity for anyone eager to dive into the world of machine learning and emerge with a solid foundation and practical experience. Sign up to embark on this exciting journey of discovery and innovation in the field of AI!",
+      "Our Machine Learning workshop is a hands-on introduction to AI, led by members of our E-Board! Over the semester, you'll learn the core ideas behind machine learning in Python, from Linear Regression and K-Nearest Neighbors all the way to building your first neural network, and put them to work on real-world projects. No experience needed, just bring your curiosity!",
   },
 ];
 
