@@ -9,7 +9,6 @@ import Home from "../../pages/Home";
 import Events from "../../pages/Events";
 // import PhotoGallery from "../../pages/PhotoGallery"; // hidden until reimplemented
 import EBoard from "../../pages/EBoard";
-import LatestNews from "../../pages/LatestNews";
 import ConnectWithUs from "../../pages/ConnectWithUs";
 import Datathon from "../../pages/Datathon";
 import "./Navbar.css";
@@ -64,11 +63,6 @@ const Navbar = () => {
                 </Link>
               </li>
               <li>
-                <Link className="link" to="/AI-SBU/pages/LatestNews">
-                  Latest News
-                </Link>
-              </li>
-              <li>
                 <Link className="link" to="/AI-SBU/pages/ConnectWithUs">
                   Connect With Us
                 </Link>
@@ -109,11 +103,6 @@ const Navbar = () => {
                 </Link>
               </li>
               <li>
-                <Link to="/AI-SBU/pages/LatestNews" className="dropdown-link">
-                  Latest News
-                </Link>
-              </li>
-              <li>
                 <Link to="/AI-SBU/pages/ConnectWithUs" className="dropdown-link">
                   Connect With Us
                 </Link>
@@ -137,9 +126,7 @@ const Navbar = () => {
         <Route path="/AI-SBU/pages/PhotoGallery" element={<PhotoGallery />} />
         */}
         <Route path="/AI-SBU/pages/EBoard" element={<EBoard />} />
-        <Route path="/AI-SBU/pages/LatestNews" element={<LatestNews />} />
         <Route path="/AI-SBU/pages/ConnectWithUs" element={<ConnectWithUs />} />
-        <Route path="/AI-SBU/pages/LatestNews" element={<LatestNews />} />
         <Route path="/AI-SBU/pages/Datathon" element={<Datathon />} />
       </Routes>
     </>

@@ -304,64 +304,6 @@ export const photos = [
   "../assets/photos/photo9.jpg",
 ];
 
-/** Array of BlogPost objects which represent articles relevant to AI/Tech.
- *  Make sure to update these articles every few weeks with news you find through the Eboard, club members, or just in general
- *  You can delete articles that are more than 3 months old
- *
- *  The orientation property must be alternating. So, if the previous article is leftAdjusted, then this article must be rightAdjusted.
- *
- *   The format for an article in this array is:
- *     {
- *       image: "../assets/.../imagename.filetype",
- *       title: "Totally real article name",
- *       datePosted: "February 29th",
- *       link: "www.google.com",
- *       description: "This is a general overview of the article. Sort of like a synopsis for a movie."
- *       orientation: "leftAdjusted" or "rightAdjusted"
- *       publisher: "RealNewsSource"
- *     }
- */
-export const currentArticles = [
-  {
-    image: "../assets/blogposts/openai.png",
-    title: "OpenAI Seeks to Accelerate Fundraising Ahead of Anthropic IPO",
-    datePosted: "October 19th",
-    link: "https://www.reuters.com/world/openai-seeks-accelerate-fundraising-ahead-anthropic-ipo-sources-say-2026-10-19/",
-    description:
-      "OpenAI is racing to secure investor commitments before rival Anthropic's expected public market debut in mid-November, in an unusually fast fundraising that could value the ChatGPT maker at over $1.4 trillion.",
-    orientation: "leftAdjusted",
-    publisher: "Reuters",
-  },
-];
-
-/** This array is a list of additional resources about anything AI related (e.g. Bootcamps, programs, etc).
- *  If a resource is expired, remove it from the list.
- *    If the resoucre if a reoccuring thing (e.g. Applications open every year), put it at the bottom of the list.
- *
- *   The format for a resource in this array is:
- *     {
- *       image: "../assets/.../imagename.filetype",
- *       title: "Totally real resource name",
- *       datePosted: "February 29th" or "N/A",
- *       link: "www.google.com",
- *       description: "This is a general overview of the resource. Pretend as if your a marketing agent for this resource."
- *       orientation: "leftAdjusted" or "rightAdjusted"
- *       publisher: "RealResourcePublisherName"
- *     }
- */
-export const moreArticles = [
-  {
-    image: "../assets/blogposts/freeCodeCamp.png",
-    title: "Machine Learning With Python",
-    datePosted: "N/A",
-    link: "https://www.freecodecamp.org/learn/machine-learning-with-python/",
-    description:
-      "freeCodeCamp is an online resource which offers courses on the different fields of computer science, all for free! One of the popular courses is Machine Learning With Python which includes lessons on TensorFlow and includes projects to test your skills and add to your portfolio! This is a great way to get started with Machine Learning, especially if you have very little background with AI!",
-    orientation: "leftAdjusted",
-    publisher: "freeCodeCamp",
-  },
-];
-
 /** An array representing the workshops we offer as a club.
  *  If we don't have a signuplink yet, you can enter ""
  *  For the image, it better to have a small, repeating gif
