@@ -50,9 +50,8 @@ const EventList = ({ eventList }: EventListProp) => {
     <ul className="events">
       {/*To prevent repeat code, all items in the passed array of EventProps are mapped to a <li> tag*/}
       {eventList.map((event, index) => (
-        <li>
+        <li key={index}>
           <EventCard
-            key={index}
             image={event.image}
             title={event.title}
             date={event.date}

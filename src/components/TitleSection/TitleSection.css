@@ -2,32 +2,46 @@
 */
 
 .mainBackground {
-    min-height: 400px;
+    position: relative;
+    isolation: isolate;
+    min-height: clamp(380px, 62vh, 580px);
     background-size: cover;
     background-position: center;
-    
-    background-color: white;
-    opacity: 0.9;
-    
+    background-color: var(--plum-900);
+
     display: flex;
     align-items: center;
     justify-content: center;
     text-align: center;
 }
 
-.title {
-    color: white;
-    font-size: 5em;
-    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-    width: 100%;
-    caret-color: transparent;
-    cursor:default;
-    margin: 20px;
-    text-shadow: 0px 0px 6px black;
+/* Plum gradient overlay keeps the title readable over any photo */
+.mainBackground::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background:
+        radial-gradient(ellipse at center, rgba(54, 10, 54, 0.15) 0%, rgba(54, 10, 54, 0.55) 100%),
+        linear-gradient(180deg, rgba(118, 36, 118, 0.25) 0%, rgba(54, 10, 54, 0.65) 100%);
 }
 
-@media (max-width: 800px) {
-    .title {
-        font-size: 3em;
+.title {
+    color: white;
+    font-family: var(--font-heading);
+    font-size: clamp(2.25rem, 5.5vw, 4.5rem);
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    max-width: 1000px;
+    width: 100%;
+    caret-color: transparent;
+    cursor: default;
+    margin: 2rem;
+    text-shadow: 0 4px 28px rgba(0, 0, 0, 0.35);
+
+    .Typewriter__cursor {
+        color: var(--pink-200);
+        font-weight: 400;
     }
 }

@@ -14,9 +14,9 @@ interface BufferProp {
 
 const Buffer = ({ color, bColor }: BufferProp) => {
   const style = {
-    backgroundColor: color,
-    borderColor: bColor,
-  };
+    "--buffer-color": color,
+    "--buffer-border": bColor,
+  } as React.CSSProperties;
 
   return <div className="buffer" style={style}>
     

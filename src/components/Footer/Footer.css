@@ -7,44 +7,50 @@
     justify-content: center;
     flex-direction: column;
 
-    color: black;
-    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-    
+    color: var(--ink);
+    font-family: var(--font-body);
+
     background-color: white;
-    padding: 20px;
+    padding: 2rem 1.25rem;
 
     .footerBox {
-        border-top: 3px solid black;
-        padding: 10px;
+        border-top: 1px solid rgba(118, 36, 118, 0.2);
+        padding: 1.25rem 1rem 0.25rem;
         display: flex;
         flex-direction: column;
         align-items: center;
+        gap: 0.5rem;
     }
 
     .footerTextBox {
         display: flex;
         align-items: center;
-        padding: 0px 30px 0px 30px;
-        padding-top: 5px;
+        padding: 0 1.5rem;
+
         .footerIcon {
-            font-size: 20px;
-            color: rgb(54, 10, 54);
+            font-size: 18px;
+            color: var(--plum-700);
             margin-right: 10px;
+            flex-shrink: 0;
         }
-        
+
+        p {margin: 0;}
 
         .footerText {
             display: flex;
-            
             justify-content: center;
             text-decoration: none;
             margin: 0;
-            color: black;
-            font-size: 20px;
+            color: var(--ink-soft);
+            font-size: 0.95rem;
             text-align: center;
+            transition: color 0.2s ease;
         }
 
-
+        a.footerText:hover {
+            color: var(--plum-700);
+            text-decoration: underline;
+            text-underline-offset: 3px;
+        }
     }
-    
 }

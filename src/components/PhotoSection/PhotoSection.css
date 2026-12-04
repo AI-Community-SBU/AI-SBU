@@ -18,7 +18,7 @@
         text-align: center;
 
         text-decoration: 5px underline;
-        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        font-family: var(--font-body);
     }
 
     .photos-list {

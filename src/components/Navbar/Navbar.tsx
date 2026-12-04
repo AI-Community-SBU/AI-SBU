@@ -4,7 +4,7 @@
  */
 
 import { useState } from "react";
-import { Routes, Route, Link, useLocation } from "react-router-dom";
+import { Routes, Route, Link, NavLink, useLocation } from "react-router-dom";
 import Home from "../../pages/Home";
 import Events from "../../pages/Events";
 // import PhotoGallery from "../../pages/PhotoGallery"; // hidden until reimplemented
@@ -17,6 +17,8 @@ const Navbar = () => {
   const [style, setStyle] = useState("dropdown-close");
   const location = useLocation();
   const isDatathon = location.pathname.includes("/pages/Datathon");
+  // GitHub Pages serves the home page as "/AI-SBU/", so ignore a trailing slash when highlighting Home
+  const isHome = location.pathname.replace(/\/$/, "") === "/AI-SBU";
 
   /** When called, the dropdown navigation menu switches its status.
    *  If the menu is visible, it becomes invisible and vice versa
@@ -41,36 +43,36 @@ const Navbar = () => {
             </Link>
             <ul className="links">
               <li>
-                <Link className="link" to="/AI-SBU">
+                <NavLink className={"link" + (isHome ? " active" : "")} to="/AI-SBU" end>
                   Home
-                </Link>
+                </NavLink>
               </li>
               <li>
-                <Link className="link" to="/AI-SBU/pages/Events">
+                <NavLink className="link" to="/AI-SBU/pages/Events">
                   Events
-                </Link>
+                </NavLink>
               </li>
               {/* Photo Gallery hidden until it is refined and reimplemented
               <li>
-                <Link className="link" to="/AI-SBU/pages/PhotoGallery">
+                <NavLink className="link" to="/AI-SBU/pages/PhotoGallery">
                   Photo Gallery
-                </Link>
+                </NavLink>
               </li>
               */}
               <li>
-                <Link className="link" to="/AI-SBU/pages/EBoard">
+                <NavLink className="link" to="/AI-SBU/pages/EBoard">
                   E-Board
-                </Link>
+                </NavLink>
               </li>
               <li>
-                <Link className="link" to="/AI-SBU/pages/ConnectWithUs">
+                <NavLink className="link" to="/AI-SBU/pages/ConnectWithUs">
                   Connect With Us
-                </Link>
+                </NavLink>
               </li>
               <li>
-                <Link className="link" to="/AI-SBU/pages/Datathon">
+                <NavLink className="link" to="/AI-SBU/pages/Datathon">
                   Datathon
-                </Link>
+                </NavLink>
               </li>
             </ul>
             <img className="menu-icon" src="./assets/menuIcon.svg" onClick={changeDropdownStatus}/>
@@ -78,39 +80,39 @@ const Navbar = () => {
 
           {/*Responsible for the Navbar you see on mobile devices which disappears on desktop screens*/}
           {/*Having the dropdown button shown on mobile devices is done with CSS*/}
-          <nav className={style}>
+          <nav className={style} onClick={() => setStyle("dropdown-close")}>
             <ul className="dropdown-links">
               <li>
-                <Link to="/AI-SBU" className="dropdown-link">
+                <NavLink to="/AI-SBU" className={"dropdown-link" + (isHome ? " active" : "")} end>
                   Home
-                </Link>
+                </NavLink>
               </li>
-              <li className="dropdown-link">
-                <Link to="/AI-SBU/pages/Events" className="dropdown-link">
+              <li>
+                <NavLink to="/AI-SBU/pages/Events" className="dropdown-link">
                   Events
-                </Link>
+                </NavLink>
               </li>
               {/* Photo Gallery hidden until it is refined and reimplemented
               <li>
-                <Link to="/AI-SBU/pages/PhotoGallery" className="dropdown-link">
+                <NavLink to="/AI-SBU/pages/PhotoGallery" className="dropdown-link">
                   Photo Gallery
-                </Link>
+                </NavLink>
               </li>
               */}
               <li>
-                <Link to="/AI-SBU/pages/EBoard" className="dropdown-link">
+                <NavLink to="/AI-SBU/pages/EBoard" className="dropdown-link">
                   E-Board
-                </Link>
+                </NavLink>
               </li>
               <li>
-                <Link to="/AI-SBU/pages/ConnectWithUs" className="dropdown-link">
+                <NavLink to="/AI-SBU/pages/ConnectWithUs" className="dropdown-link">
                   Connect With Us
-                </Link>
+                </NavLink>
               </li>
               <li>
-                <Link to="/AI-SBU/pages/Datathon" className="dropdown-link">
+                <NavLink to="/AI-SBU/pages/Datathon" className="dropdown-link">
                   Datathon
-                </Link>
+                </NavLink>
               </li>
             </ul>
           </nav>

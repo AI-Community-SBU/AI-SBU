@@ -1,0 +1,32 @@
+/** Global design tokens: the site's plum/pink palette and modern typefaces.
+    Use these variables in component CSS so colors and fonts stay consistent.
+*/
+
+:root {
+    --plum-900: rgb(54, 10, 54);
+    --plum-700: rgb(118, 36, 118);
+    --mauve-500: rgb(160, 104, 150);
+    --mauve-400: rgb(187, 130, 177);
+    --pink-200: rgb(227, 186, 227);
+    --pink-50: rgb(255, 231, 250);
+    --ink: rgb(42, 20, 40);
+    --ink-soft: rgb(84, 58, 80);
+
+    --font-heading: "Poppins", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+    --radius-lg: 24px;
+    --radius-md: 16px;
+    --shadow-soft: 0 18px 40px -18px rgba(54, 10, 54, 0.45);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-body);
+    color: var(--ink);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}

@@ -33,7 +33,7 @@
 
     .socialmedia-title {
         color: white;
-        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        font-family: var(--font-body);
         margin: 20px;
         font-size: 20px;
     }
@@ -54,7 +54,7 @@
         .socialmedia-link {
             color: black;
             text-decoration: none;
-            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            font-family: var(--font-body);
         }
     }
 }
@@ -79,7 +79,7 @@
     }
 
     .mediasection-title {
-        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        font-family: var(--font-body);
         font-size: 5em;
         text-align: center;
         margin: 30px 0 30px 0;

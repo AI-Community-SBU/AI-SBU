@@ -7,16 +7,23 @@
 }
 
 body {
-    padding: 1.5em;
-    background-color: rgb(54, 10, 54) !important;
+    padding: 1.25em;
+    background-color: var(--plum-900) !important;
     caret-color: transparent;
 }
 
 .website {
-    border: 10px solid rgb(118, 36, 118);
-    border-radius: 10px;
+    border: 8px solid var(--plum-700);
+    border-radius: var(--radius-lg);
+    overflow: clip;
+    box-shadow: 0 30px 80px -20px rgba(0, 0, 0, 0.6);
 }
 
 @media (max-width: 800px) {
     body {padding: 0;}
+
+    .website {
+        border-width: 0;
+        border-radius: 0;
+    }
 }

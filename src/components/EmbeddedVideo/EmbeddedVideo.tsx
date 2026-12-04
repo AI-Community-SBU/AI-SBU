@@ -40,17 +40,21 @@ const EmbeddedVideo = ({ video, text}: EmbeddedVideoProp) => {
 
   return (
     
-    <div style = {{position: "relative"}}>
+    <div className="video-wrapper">
       <video
         className="video"
         onMouseOver={start}
         onMouseLeave={pause}
         muted
+        playsInline
         loop
       >
         <source src={video} type="video/mp4" />
       </video>
-      <h2 className="video-text" id="text"><strong>{text}</strong></h2>
+      <h2 className="video-text" id="text">
+        {text}
+        <span className="video-hint">Hover to play</span>
+      </h2>
     </div>
     
   );

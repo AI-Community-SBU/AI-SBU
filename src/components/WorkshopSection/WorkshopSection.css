@@ -38,7 +38,7 @@
         margin-left: 3%;
         
 
-        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        font-family: var(--font-body);
 
         .workshop-titles {
             padding-bottom: 20px; 
@@ -93,7 +93,7 @@
         
 
         text-decoration: 5px underline;
-        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        font-family: var(--font-body);
     }
 
     .workshopsection-list {
