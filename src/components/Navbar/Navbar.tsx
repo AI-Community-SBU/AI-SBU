@@ -7,7 +7,7 @@ import { useState } from "react";
 import { Routes, Route, Link, useLocation } from "react-router-dom";
 import Home from "../../pages/Home";
 import Events from "../../pages/Events";
-import PhotoGallery from "../../pages/PhotoGallery";
+// import PhotoGallery from "../../pages/PhotoGallery"; // hidden until reimplemented
 import EBoard from "../../pages/EBoard";
 import LatestNews from "../../pages/LatestNews";
 import ConnectWithUs from "../../pages/ConnectWithUs";
@@ -51,11 +51,13 @@ const Navbar = () => {
                   Events
                 </Link>
               </li>
+              {/* Photo Gallery hidden until it is refined and reimplemented
               <li>
                 <Link className="link" to="/AI-SBU/pages/PhotoGallery">
                   Photo Gallery
                 </Link>
               </li>
+              */}
               <li>
                 <Link className="link" to="/AI-SBU/pages/EBoard">
                   E-Board
@@ -94,11 +96,13 @@ const Navbar = () => {
                   Events
                 </Link>
               </li>
+              {/* Photo Gallery hidden until it is refined and reimplemented
               <li>
                 <Link to="/AI-SBU/pages/PhotoGallery" className="dropdown-link">
                   Photo Gallery
                 </Link>
               </li>
+              */}
               <li>
                 <Link to="/AI-SBU/pages/EBoard" className="dropdown-link">
                   E-Board
@@ -129,7 +133,9 @@ const Navbar = () => {
       <Routes>
         <Route index path="/AI-SBU" element={<Home />} />
         <Route path="/AI-SBU/pages/Events" element={<Events />} />
+        {/* Photo Gallery hidden until it is refined and reimplemented
         <Route path="/AI-SBU/pages/PhotoGallery" element={<PhotoGallery />} />
+        */}
         <Route path="/AI-SBU/pages/EBoard" element={<EBoard />} />
         <Route path="/AI-SBU/pages/LatestNews" element={<LatestNews />} />
         <Route path="/AI-SBU/pages/ConnectWithUs" element={<ConnectWithUs />} />
