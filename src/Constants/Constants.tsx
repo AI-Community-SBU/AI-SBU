@@ -16,13 +16,7 @@
  *     }
  */
 export const upcomingEvents = [
-  {
-    image: "../assets/GBMs/NNN.png",
-    title: "Neural Networking Night",
-    date: "December 4th",
-    location: "SAC 302",
-    description: "An evening filled with fun, good food, board games, prizes, and meeting new people!"
-  }
+  
 ];
 
 /** Array of previous events in the form of an EventProp so it can be passed to EventSection tag.
@@ -41,7 +35,12 @@ export const upcomingEvents = [
  *     }
  */
 export const previousEvents = [
-    {
+  {
+    image: "../assets/GBMs/NNN.png",
+    title: "Neural Networking Night",
+    description: "An evening filled with fun, good food, board games, prizes, and meeting new people!"
+  },
+  {
     image: "../assets/GBMs/potluck.png",
     title: "Thanksgiving Potluck",
     description: "Come celebrate the season of gratitude at our cozy Thanksgiving Potluck! Enjoy a hearty spread of classic dishes, savory and sweet, play some fun games, and make lasting memories with friends old and new."
@@ -96,11 +95,6 @@ export const previousEvents = [
     title: "Intro to AI Bioinformatics Workshop",
     description: "Learn about how Artificial Intelligence and Machine Learning are applied to bioinformatics!"
   },
-  {
-    image: "../assets/GBMs/OpenCVWorkshopPoster.png",
-    title: "OpenCV Workshop",
-    description: "Interested in making your computer see? Curious about how to get it to recognize visual patterns like colors and shapes? Join us at our OpenCV workshop this Wednesday on March 11th from 5-6:30 p.m. in Old CS 2120!"
-  }
 ];
 
 /** Array of EBoard members written in the format of a EBoardProp so the array can be passed to the EBoardSection tag.
@@ -379,6 +373,11 @@ export const medias = [
  */
 export const previousEventsHomepage = [
   {
+  image: "../assets/GBMs/NNN.png",
+  title: "Neural Networking Night",
+  description: "An evening filled with fun, good food, board games, prizes, and meeting new people!"
+  },
+  {
     image: "../AI-SBU/assets/GBMs/potluck.png",
     title: "Thanksgiving Potluck",
     description: "Come celebrate the season of gratitude at our cozy Thanksgiving Potluck! Enjoy a hearty spread of classic dishes, savory and sweet, play some fun games, and make lasting memories with friends old and new."
@@ -387,11 +386,6 @@ export const previousEventsHomepage = [
     image: "../AI-SBU/assets/GBMs/margaretschedel.png",
     title: "Guest Speaker Margaret Schedel",
     description: "Dr. Schedel is a professor of music and core faculty member at Stony Brook University’s Institute for Advanced Computational Science. She’s a composer, sound artist, and startup founder with over 20 years of research in machine learning and sonification. She also collaborates with researchers at Brookhaven National Laboratory."
-  },
-  {
-    image: "../AI-SBU/assets/GBMs/escaperoomnight.png",
-    title: "Escape Room Night",
-    description: " Put your problem-solving skills to the test as you crack codes, solve mysteries, and race against the clock! Bring your friends, think outside the box, and see if you've got what it takes to escape!"
   }
 ];
 
